@@ -18,7 +18,7 @@ To write a YACC program to recognize the grammar anb where n>=10.
 ```
 
 %{
-#include "exp5_0005.tab.h"
+#include "exp5_0041.tab.h"
 %}
 
 %%
